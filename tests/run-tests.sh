@@ -1476,8 +1476,8 @@ else
   echo "  (python3 absent — T122 skipped)"
 fi
 
-grp "T123 — real CI: a .github/workflows wires the three suites (run-tests.sh + pytest + parity.sh)"
-check "T123.1 a valid CI workflow exists and invokes the three suites on push/PR (ci-workflow.sh → CI-WORKFLOW-OK)" \
+grp "T123 — real CI: tests/ci-local.sh wires the three suites (run-tests.sh + pytest + parity.sh)"
+check "T123.1 the CI script exists and invokes the three suites (ci-workflow.sh → CI-WORKFLOW-OK)" \
   'bash "'"$GEX"'/ci-workflow.sh" 2>&1 | grep -q "CI-WORKFLOW-OK"'
 
 grp "T124 — anti-drift: the how-to index + dev-tests T-table stay derived-consistent with source"

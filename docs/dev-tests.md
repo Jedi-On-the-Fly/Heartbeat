@@ -139,7 +139,7 @@ Helpers: `ok`/`ko` (counters), `check "<label>" '<cond>'` (`eval` the condition)
 | T120 | `hb init` preserves the append-only event log unless --force (parity with node) (`init-preserves-log.sh`) |
 | T121 | gate criteria run under bash in both runtimes (not dash) + failing output surfaced (`gate-shell-parity.sh`) |
 | T122 | the pre-push hook is self-contained/honest — tested as it runs; hb-absent = skip, not import-error block (`pre-push-selfcontained.sh`) |
-| T123 | CI workflow wires the three suites (run-tests.sh + pytest + parity.sh) (`ci-workflow.sh`) |
+| T123 | the CI (`tests/ci-local.sh`) wires the three suites (run-tests.sh + pytest + parity.sh) (`ci-workflow.sh`) |
 | T124 | how-to index + dev-tests T-table stay derived-consistent with source (`index-coverage.sh`) |
 | T125 | honest claims — LICENSE (MIT) + no unpublished pip-install as an install line (`claim-honesty.sh`) |
 | T126 | kernel: rot-lint precision (`rot-lint-precision.sh`) — extractPaths excludes sed/awk constructs + absolute paths, keeps real relative artifacts |
